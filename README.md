@@ -1,156 +1,33 @@
-<div align="center">
+# Aayush Mishra
 
-```text
-╔═══════════════════════════════════════════════════════════════╗
-║                                                               ║
-║   ░█████╗░░█████╗░██╗░░░██╗██╗░░░██╗░██████╗██╗░░██╗          ║
-║   ██╔══██╗██╔══██╗╚██╗░██╔╝██║░░░██║██╔════╝██║░░██║          ║
-║   ███████║███████║░╚████╔╝░██║░░░██║╚█████╗░███████║          ║
-║   ██╔══██║██╔══██║░░╚██╔╝░░██║░░░██║░╚═══██╗██╔══██║          ║
-║   ██║░░██║██║░░██║░░░██║░░░╚██████╔╝██████╔╝██║░░██║          ║
-║   ╚═╝░░╚═╝╚═╝░░╚═╝░░░╚═╝░░░╚═════╝░╚═════╝░╚═╝░░╚═╝           ║
-║                                                               ║
-║         [ Security · Systems · Code that matters ]            ║
-╚═══════════════════════════════════════════════════════════════╝
-```
+Computer Science undergrad at Jamia Hamdard, New Delhi (B.Tech '27), focused on Linux systems, defensive security tooling, and security automation. I build monitoring and detection software that catches threats in real time rather than in post-incident logs.
 
-</div>
+## Systems & Security Engineering
 
-<div align="center">
+Built an end-to-end File Integrity Monitoring and ransomware containment stack across Linux/WSL2:
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=CSE+%40+Jamia+Hamdard+University;Security+%7C+Systems+%7C+Builder;Breaking+things+to+understand+them;Always+shipping%2C+never+stopping.)
+- Replaced periodic cron-based integrity scans with continuous Linux `inotify` observation, a 0.5-second quiet window to coalesce atomic editor writes (`vim`, `sed -i`), and persistent SQLite `SHA-256` baselines.
+- Engineered multi-signal behavioral escalation (`DECOY`, `SPEED`, `ENTROPY`, `SUSTAINED`, `SLOW_SUSPICION`) paired with opt-in `PROTECT` containment (delayed-promotion clean snapshots, best-effort `/proc` process termination, and `/` / `$HOME` safety guards).
+- Verified the stack across 300 backend tests (72 Sentinel + 228 Rewind) and 115 headless Chromium UI checks enforcing WCAG contrast across Dark, Light, and High-Contrast offline themes.
 
-</div>
+## Projects
 
----
+**Sentinel** - [Repository](https://github.com/AayushhMishraa/Sentinel) · [Feature Walkthrough](https://github.com/AayushhMishraa/Sentinel#visual-walkthrough--feature-showcase)
 
-<div align="center">
+Real-time File Integrity Monitoring (FIM) and behavioral defense system extending Rewind across multi-directory Linux paths. Tracks cryptographic baselines (`SHA-256`, permissions, ownership, size, Shannon entropy), generates unified line diffs with sensitive-secret redaction, buffers events locally in SQLite during server outages, and provides a Flask operations console with Approve/Reject baseline workflows and 30-day PDF compliance reports.
 
-[![GitHub followers](https://img.shields.io/github/followers/AayushhMishraa?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=00ff41)](https://github.com/AayushhMishraa)
-[![Profile Views](https://komarev.com/ghpvc/?username=AayushhMishraa&style=for-the-badge&color=00ff41&labelColor=0d1117)](https://github.com/AayushhMishraa)
+**Rewind** - [Repository](https://github.com/AayushhMishraa/rewind)
 
-</div>
+Endpoint ransomware containment and recovery engine for Linux directories. Detects rapid modification bursts and sudden entropy shifts, deploys canary decoy traps, attempts `/proc` process-tree isolation (`SIGSTOP`/`SIGKILL`), and restores modified or deleted files from verified local snapshots.
 
-<br/>
+**SignalForge** - [Repository](https://github.com/AayushhMishraa/SignalForge)
 
-## `> whoami`
+Chrome Manifest V3 anti-phishing extension combining a 25-rule static heuristic engine (Punycode/homoglyph spoofing, Levenshtein typosquatting, structural abuse patterns) with VirusTotal API v3 checks, RDAP domain-age scoring, and LLaMA-3 risk explanations via Groq before unsafe pages load.
 
-```bash
-$ cat /etc/aayush.conf
+## Stack
 
-NAME        = "Aayush Mishra"
-ROLE        = "CSE Undergrad @ Jamia Hamdard University [3rd Year]"
-CURRENT     = "Building things. Breaking things. Understanding why."
-INTERESTS   = ["Web Security", "Network Security", "Cryptography", "Privacy"]
-FOCUS       = "Making software that doesn't embarrass its maker"
-STATUS      = "Somewhere between 'it works on my machine' and production"
-MINDSET     = "The best code I'll ever write is tomorrow's."
-```
+Python, JavaScript, C, SQL, Flask, FastAPI, SQLite, Linux (inotify, procfs), HTML/CSS, Tailwind CSS, Pytest, Playwright, Scikit-learn, NumPy, Pandas, Wireshark, Git
 
-<br/>
+## Contact
 
-## `> ls ./projects`
-
-<table>
-<tr>
-<td width="100%">
-
-### 🛡️ SignalForge
-**AI-assisted Chrome extension that detects phishing attacks in real-time.**
-Combines ML-based URL analysis, DOM inspection, and a custom threat scoring engine. Built because phishing is still the #1 attack vector and existing tools are either slow or dumb.
-
-`Chrome Extension` `AI/ML` `Web Security` `JavaScript`
-
-</td>
-</tr>
-</table>
-
-> More projects in the works. Watch this space.
-
-<br/>
-
-## `> cat skills.txt`
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff41)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff41)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00ff41)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00ff41)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00ff41)
-
-**Tools & Frameworks**
-
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00ff41)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00ff41)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0d1117?style=for-the-badge&logo=python&logoColor=00ff41)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=00ff41)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00ff41)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=00ff41)
-
-**Security & Networks**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=00ff41)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff41)
-![Cryptography](https://img.shields.io/badge/Cryptography-0d1117?style=for-the-badge&logo=gnuprivacyguard&logoColor=00ff41)
-
-**Environments**
-
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00ff41)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff41)
-![VSCode](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=00ff41)
-![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff41)
-
-</div>
-
-<br/>
-
-## `> cat current_status.log`
-
-```text
-[ACTIVE]   ──  3rd Year CSE
-[BUILDING] ──  Something in security
-[LEARNING] ──  Going deeper on networks
-[NEXT]     ──  CTFs
-```
-
-<br/>
-
-## `> grep -r "philosophy" ./brain`
-
-```text
-> Security is not a feature. It's a foundation.
-> Understand the system before you trust it.
-> Read the source. Always.
-> Ship something real. Improve it forever.
-> The terminal is home.
-```
-
-<br/>
-
-## `> ping aayush`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-AayushhMishraa-0d1117?style=for-the-badge&logo=github&logoColor=00ff41)](https://github.com/AayushhMishraa)
-
-*Open to collabs on security tools, interesting projects, and anything that solves real problems.*
-
-</div>
-
----
-
-<div align="center">
-
-```text
-╔══════════════════════════════════════════════════════╗
-║  "The quieter you become, the more you can hear."    ║
-║                              — Kali Linux motto      ║
-╚══════════════════════════════════════════════════════╝
-```
-
-![Snake animation](https://raw.githubusercontent.com/AayushhMishraa/AayushhMishraa/output/github-contribution-grid-snake-dark.svg)
-
-</div>
+[devxaayush@gmail.com](mailto:devxaayush@gmail.com) · [GitHub](https://github.com/AayushhMishraa) · [Sentinel](https://github.com/AayushhMishraa/Sentinel)
