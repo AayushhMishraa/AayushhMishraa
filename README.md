@@ -12,17 +12,17 @@ Built an end-to-end File Integrity Monitoring and ransomware containment stack a
 
 ## Projects
 
-**Sentinel** · *A Real-Time Linux File Integrity Monitoring & Behavioral Defense System* - [Repository](https://github.com/AayushhMishraa/Sentinel) · [Feature Walkthrough](https://github.com/AayushhMishraa/Sentinel#visual-walkthrough--feature-showcase)
+**Sentinel** - [Repository](https://github.com/AayushhMishraa/Sentinel) · [Feature Walkthrough](https://github.com/AayushhMishraa/Sentinel#visual-walkthrough--feature-showcase)
 
-Extends Rewind across multi-directory Linux paths with persistent SQLite baselines (`SHA-256`, permissions, ownership, size, Shannon entropy), unified line diffs with sensitive-secret redaction, disk-buffered HTTP event delivery, and a Flask operations console with Approve/Reject baseline workflows and 30-day PDF compliance reports.
+Real-time Linux file integrity monitor that catches unauthorized tampering and active ransomware bursts as they happen, without waiting on cron scans. Tracks multi-directory SQLite baselines (`SHA-256`, permissions, ownership, Shannon entropy), computes unified line diffs with secret redaction, buffers events locally during outages, and drives a Flask operations console with Approve/Reject baseline triage and 30-day PDF audit reports.
 
-**Rewind** · *A Real-Time Linux Ransomware Detection & Snapshot Recovery Engine* - [Repository](https://github.com/AayushhMishraa/rewind)
+**Rewind** - [Repository](https://github.com/AayushhMishraa/rewind)
 
-Monitors Linux directories for rapid modification bursts and sudden entropy shifts, deploys canary decoy traps, attempts `/proc` process-tree isolation (`SIGSTOP`/`SIGKILL`), and restores modified or deleted files from verified local snapshots.
+Ransomware circuit breaker built for Linux directories that freezes offending process trees mid-attack and rolls damaged files back from clean snapshots. Combines burst-velocity and entropy heuristics with canary decoys, best-effort `/proc` process isolation (`SIGSTOP`/`SIGKILL`), and safety guards preventing root or home directory rollbacks.
 
-**SignalForge** · *An AI-Powered Anti-Phishing Chrome Extension* - [Repository](https://github.com/AayushhMishraa/SignalForge)
+**SignalForge** - [Repository](https://github.com/AayushhMishraa/SignalForge)
 
-Chrome Manifest V3 extension combining a 25-rule static heuristic engine (Punycode/homoglyph spoofing, Levenshtein typosquatting, structural abuse patterns) with VirusTotal API v3 checks, RDAP domain-age scoring, and LLaMA-3 risk explanations via Groq before unsafe pages load.
+Chrome Manifest V3 anti-phishing extension that intercepts deceptive URLs before the page executes using a 25-rule static heuristic engine, VirusTotal v3 lookups, RDAP domain-age scoring, and LLaMA-3 threat explanations via Groq. Flags Punycode/homoglyph spoofing, Levenshtein typosquatting, and obfuscated URLs directly inside `chrome.webNavigation`.
 
 ## Stack
 
