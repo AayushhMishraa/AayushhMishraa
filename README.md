@@ -30,4 +30,4 @@ Python, JavaScript, C, SQL, Flask, FastAPI, SQLite, Linux (inotify, procfs), HTM
 
 ## Contact
 
-[devxaayush@gmail.com](mailto:devxaayush@gmail.com) · [GitHub](https://github.com/AayushhMishraa) · [Sentinel](https://github.com/AayushhMishraa/Sentinel)
+[devxaayush@gmail.com](mailto:devxaayush@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aayushmishra-dev)
