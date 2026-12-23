@@ -20,7 +20,7 @@ Real-time Linux file integrity monitor that catches unauthorized tampering and a
 
 Ransomware circuit breaker built for Linux directories that freezes offending process trees mid-attack and rolls damaged files back from clean snapshots. Combines burst-velocity and entropy heuristics with canary decoys, best-effort `/proc` process isolation (`SIGSTOP`/`SIGKILL`), and safety guards preventing root or home directory rollbacks.
 
-**SignalForge** - [Repository](https://github.com/AayushhMishraa/SignalForge)
+**SignalForge** - [Repository](https://github.com/AayushhMishraa/SignalForge) · [Feature Walkthrough](https://github.com/AayushhMishraa/SignalForge#screenshots--feature-showcase)
 
 Chrome Manifest V3 anti-phishing extension that intercepts deceptive URLs before the page executes using a 25-rule static heuristic engine, VirusTotal v3 lookups, RDAP domain-age scoring, and LLaMA-3 threat explanations via Groq. Flags Punycode/homoglyph spoofing, Levenshtein typosquatting, and obfuscated URLs directly inside `chrome.webNavigation`.
 
